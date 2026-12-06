@@ -34,7 +34,7 @@ Python, Pandas, NumPy, Matplotlib, SciPy, Google Colab, Microsoft Excel and Goog
 - Aiziya Sagyntay
 
 ## Academic Information
-Narxoz University — School of Digital Technologies
+Narxoz University - School of Digital Technologies
 
 Bachelor's Programme: Applied Mathematics in Digital Economy
 
